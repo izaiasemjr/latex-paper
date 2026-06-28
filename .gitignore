@@ -1,0 +1,33 @@
+# Arquivos temporarios do sistema/editor
+.DS_Store
+Thumbs.db
+desktop.ini
+*~
+*.swp
+
+# Arquivos locais do VS Code
+.vscode/settings.json
+
+# Arquivos locais gerados por agentes/ferramentas
+.agents/
+
+# Saidas e auxiliares de compilacao LaTeX
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.run.xml
+*.synctex.gz
+*.toc
+*.xdv
+
+# PDF gerado a partir do main.tex
+/main.pdf
+
+# Pastas temporarias comuns
+tmp/
+temp/
