@@ -1,0 +1,76 @@
+% !TeX program = pdflatex
+\documentclass[10pt,a4paper,conference]{IEEEtran}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[brazilian]{babel}
+
+\IfFileExists{newtxtext.sty}{\usepackage{newtxtext}}{}
+\usepackage{amsmath,amssymb}
+\IfFileExists{newtxmath.sty}{\usepackage{newtxmath}}{}
+
+\usepackage{cite}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{multirow}
+\usepackage{float}
+\usepackage{url}
+
+\newcolumntype{C}{>{\centering\arraybackslash}X}
+\newcolumntype{L}{>{\raggedright\arraybackslash}X}
+\newcolumntype{R}{>{\raggedleft\arraybackslash}X}
+
+\renewcommand{\abstractname}{Resumo}
+\renewcommand{\IEEEkeywordsname}{Palavras-chave}
+\renewcommand{\refname}{Bibliografia}
+
+\makeatletter
+\newcommand{\inscricao}[1]{\gdef\@inscricao{#1}}
+\newcommand{\areatematica}[1]{\gdef\@areatematica{#1}}
+\gdef\@inscricao{[Inserir nº de inscrição aqui]}
+\gdef\@areatematica{[Inserir título da área temática aqui]}
+
+\newcommand{\makeplantitle}{%
+  \onecolumn
+  \thispagestyle{empty}
+  \noindent{\large\bfseries Nº de inscrição:}~{\large\@inscricao}\par
+  \vspace{0.25em}
+  \noindent{\large\bfseries Área temática:}~{\large\@areatematica}\par
+  \vspace{5.7em}
+  \begin{center}
+    {\fontsize{24}{28}\selectfont\bfseries \@title\par}
+  \end{center}
+  \clearpage
+  \twocolumn
+}
+\makeatother
+
+\pagestyle{empty}
+
+\title{Título do Plano de Pesquisa}
+\inscricao{[Inserir nº de inscrição aqui]}
+\areatematica{[Inserir título da área temática aqui]}
+
+\begin{document}
+
+\makeplantitle
+
+\begin{abstract}
+\input{sections/00-resumo}
+\end{abstract}
+
+\begin{IEEEkeywords}
+plano de pesquisa, formatação, estilo, seções.
+\end{IEEEkeywords}
+
+\input{sections/01-introducao}
+\input{sections/02-detalhamento-tecnico}
+\input{sections/03-objetivos}
+\input{sections/04-resultados-esperados}
+\input{sections/05-conclusoes}
+
+\input{bibliografia}
+
+\end{document}
